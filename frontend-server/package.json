@@ -1,0 +1,16 @@
+{
+  "name": "nye-quiz-frontend-server",
+  "version": "1.0.0",
+  "description": "Frontend server for New Year's Quiz 2025",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Team Buzzer - New Year's Quiz 2025</title>
+    <link rel="stylesheet" href="team.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Registration Screen -->
+        <div class="registration-screen" id="registrationScreen">
+            <h1>New Year's Quiz 2025</h1>
+            <h2>Team Buzzer</h2>
+            <form id="registrationForm">
+                <input 
+                    type="text" 
+                    id="teamNameInput" 
+                    placeholder="Enter your team name" 
+                    required
+                    maxlength="30"
+                    autocomplete="off"
+                >
+                <button type="submit" id="registerBtn">Join Game</button>
+            </form>
+            <div class="connection-status" id="connectionStatus">
+                <span class="status-indicator" id="statusIndicator"></span>
+                <span class="status-text" id="statusText">Connecting...</span>
+            </div>
+        </div>
+
+        <!-- Buzzer Screen -->
+        <div class="buzzer-screen hidden" id="buzzerScreen">
+            <div class="team-info">
+                <h2 id="teamNameDisplay">Team Name</h2>
+            </div>
+            
+            <div class="buzzer-container">
+                <div class="buzzer-button" id="buzzerButton">
+                    <span class="buzzer-text">BUZZ</span>
+                    <span class="buzzer-subtext" id="buzzerSubtext">Tap when ready</span>
+                </div>
+            </div>
+
+            <div class="buzzer-feedback" id="buzzerFeedback"></div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="team.js"></script>
+</body>
+</html>
+
